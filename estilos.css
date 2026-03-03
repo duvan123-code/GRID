@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* GRID PRINCIPAL */
+.layout {
+  display: grid;
+  grid-template-columns: 250px 1fr; /* primera columna fija */
+  grid-template-rows: 100px 1fr 100px; /* primera y última iguales */
+  height: 100vh;
+  gap: 10px;
+  padding: 10px;
+}
+
+/* HEADER Y FOOTER */
+.header,
+.footer {
+  grid-column: 1 / 3;
+  background: #222;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: #444;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin: 15px 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background: #666;
+}
+
+/* GALERÍA */
+.gallery {
+  column-count: 3; /* efecto masonry */
+  column-gap: 10px;
+}
+
+/* IMÁGENES */
+.gallery img {
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  break-inside: avoid;
+}
